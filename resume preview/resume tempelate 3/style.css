@@ -1,0 +1,302 @@
+* {
+    font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.main {
+    margin: 100px auto;
+    width: 60%;
+    display: flex;
+    box-shadow: -80px 80px 80px 20px grey;
+}
+
+.first-panel {
+    width: 40%;
+    background-image: linear-gradient(to bottom right, rgb(21, 34, 53), rgb(16, 19, 54));
+    color: white;
+}
+
+.second-panel {
+    width: 100%;
+    background-image: linear-gradient(to bottom right, rgb(233, 233, 233), rgb(207, 207, 207));
+
+}
+
+.heading {
+    margin-top: 30px;
+    font-size: 25px;
+    color: rgb(9, 9, 53);
+    font-weight: bold;
+    text-transform: uppercase;
+    display: flex;
+    white-space: nowrap;
+}
+
+.headingside {
+    padding-right: 10px;
+}
+
+.fline {
+    display: inline-block;
+    vertical-align: middle;
+    background-color: white;
+    border: none;
+    height: 3px;
+    width: 100%;
+    position: relative;
+    top: 20px;
+
+}
+
+.line {
+    display: inline-block;
+    vertical-align: middle;
+    background-color: white;
+    border: none;
+    height: 3px;
+    width: 100%;
+    position: relative;
+    top: 20px;
+    background-color: rgb(9, 9, 53);
+}
+
+.username {
+    font-size: 35px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.firstname {
+    font-weight: 100;
+
+}
+
+.title {
+    text-transform: capitalize;
+    text-align: center;
+    font-size: 18px;
+}
+
+.section {
+    display: flex;
+    text-transform: uppercase;
+    font-size: 20px;
+    margin: 30px 0px;
+    white-space: nowrap;
+
+}
+
+.profilecontainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pcontainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 130px;
+    width: 120px;
+    background-color: rgb(211, 211, 211);
+    clip-path: polygon(0 25%, 50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%);
+}
+
+.hexagon {
+    height: 126px;
+    width: 116px;
+    background-color: white;
+    clip-path: polygon(0 25%, 50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%);
+}
+
+.shape {
+    width: 100%;
+    height: 100%;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fitempadding {
+    margin: 10px 20px 30px;
+}
+
+.fitempaddinga {
+    margin: 10px 20px 30px 20px;
+    line-height: 6px;
+}
+
+.sitempadding {
+    margin: 0px 20px 30px;
+}
+
+.picitempadding {
+    padding: 30px;
+    padding-bottom: 0px;
+}
+
+.sideli {
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.mainli {
+    margin-bottom: 30px;
+}
+
+.sideul {
+    padding: 0px 30px
+}
+
+.contact-hexagon {
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    width: 35px;
+    background-color: rgb(255, 255, 255);
+    clip-path: polygon(0 25%, 50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%);
+}
+
+.contact-imgcont {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    clip-path: polygon(0 25%, 50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%);
+    height: 35px;
+    width: 30px;
+    background-color: rgb(255, 255, 255);
+}
+
+.iconimg {
+    height: 15px;
+    width: 15px;
+}
+
+.sidecorrection {
+    display: flex;
+    align-items: center;
+}
+
+.fimg {
+    padding-left: 10px;
+    height: 50px;
+    width: 50px;
+    position: relative;
+    top: -10px;
+}
+
+.side-hexagon {
+    margin-left: 20px;
+    margin-right: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    width: 35px;
+    background-color: rgb(255, 255, 255);
+    clip-path: polygon(0 25%, 50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%);
+
+}
+
+.side-imgcont {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    clip-path: polygon(0 25%, 50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%);
+    height: 35px;
+    width: 30px;
+    background-color: rgb(25, 33, 61);
+
+}
+
+.main-hexagon {
+    margin-left: 20px;
+    margin-right: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    width: 35px;
+    background-color: #19213d;
+    clip-path: polygon(0 25%, 50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%);
+
+}
+
+.main-imgcont {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    clip-path: polygon(0 25%, 50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%);
+    height: 35px;
+    width: 30px;
+    background-color: rgb(228, 228, 228);
+
+}
+
+.container{
+    border: solid 2px #19213d;
+    border-radius: 10px;
+    width: 100px;
+    height: 9px;
+    background-color: rgb(232, 232, 232);
+    margin: 8px 0px;
+}
+
+.progress{
+    border-radius: 3px;
+    width:80%;
+    height: 100%;
+    background-color: #19213d;
+}
+.maincontainer{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 250px;
+    justify-content: space-between;
+    margin-left: 10px;
+}
+.mainlii {
+    text-transform: uppercase;
+}
+
+.wcontainer{
+    border: solid 2px rgb(255, 255, 255);
+    border-radius: 10px;
+    width: 100px;
+    height: 9px;
+    background-color: rgb(25, 33, 61);
+    margin: 8px 0px;
+}
+
+.wprogress{
+    border-radius: 3px;
+    width:80%;
+    height: 100%;
+    background-color: #ffffff;
+}
+
+.master{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+}
+.usethis{
+    margin: 100px auto;
+    background-color: rgb(14, 14, 194); 
+    color: white;
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    width: 100px;
+    align-items: center;
+    padding: 10px 20px;
+    font-weight: 600;
+    font-size: 20px;
+    
+}

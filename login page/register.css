@@ -1,0 +1,201 @@
+*{
+    font-family: -apple-system,system-ui,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+
+}
+
+
+body{
+    background-color: #35498a;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    justify-content: center;
+}
+h1{
+    margin:0px;
+}
+
+.text{
+    color: grey;
+    font-weight: 1;
+}
+.textor{
+    color: grey;
+}
+
+.main{
+    background-color: rgba(255, 255, 255, 0.918);
+    margin-top: 2.5vh ;
+    margin-bottom: 2vh ;
+    margin-left: 36.5vw;
+    margin-right: 35vw;
+    padding: 33px;
+    width: 350px;
+}
+
+
+.firsthr{
+    display: inline-flex ;
+    vertical-align: middle;
+    width: 140px;
+    margin-right: 20px;
+    height: 1px;
+    border:none;
+    background-color: rgba(0, 0, 0, 0.151);
+}
+.secondhr{
+    display: inline-flex ;
+    vertical-align: middle;
+    width: 140px;
+    margin-left: 20px;
+    border:none;
+    height:1px;
+    background-color: rgba(0, 0, 0, 0.151);
+}
+.bluebutton{
+    background-color: blue;
+    border-radius: 999px ;
+    color:white;
+    border: 1px solid blue;
+    font-weight: bold;
+    font-size: 16px;
+    height: 40px;
+    text-align: center;
+    margin: 5px 0px;
+    width: 100%;
+}
+.bluebutton:hover{
+    background-color: darkblue;
+    
+}
+
+.border{
+    border: 1px solid rgba(128, 128, 128, 0.384);
+    background-color: rgba(255, 255, 255, 0.842);
+    border-radius: 999px ;
+    font-weight: 700;
+    font-size: 15px;
+    height: 30px;
+    padding-top: 10px;
+    width: 100%;
+    margin: 8px 0px ;
+}
+
+.border:hover{
+background-color: rgba(255, 255, 255, 0.37);
+}
+
+img{
+    width: 19px;
+    height: 20px;
+    padding-right: 15px;
+    vertical-align: middle;
+}
+
+input[type=text]{
+    width: 95%;
+    border: 1px solid #767676;
+    border-radius: 2px;
+    font-size: 15px;
+    height: 50px ;  
+}
+::placeholder{
+    font-size: 18px; 
+    position: absolute;
+    top: 30%;
+    transition: all .4s;
+}
+input[type=text]:focus::placeholder{
+    color: rgb(27, 66, 126);
+    font-size: 13px;
+    top: 1%;
+    transition: all .4s;
+    
+}
+
+input[type=text]:focus{
+   outline: none;
+   border-color: rgb(27, 66, 126);
+   
+}
+
+@media screen and  (max-width:1058px){
+    .main{
+            margin:50px 250px;
+    }
+}
+
+@media screen and  (max-width:846px){
+    .main{
+            margin:50px 150px;
+    }
+}
+
+@media screen and  (max-width:600px){
+    .main{
+            
+            margin:50px 50px;
+    }
+}
+
+@media screen and  (max-width:450px){
+    .main{
+        margin-left: 0px;
+        padding-left: 2px;
+        padding-right: 4px;
+        margin-right: 0px;
+        width: 100%;
+}
+}
+
+.fn[type=text]{
+        width: 40%;
+        display: flex;
+        float: left;
+        margin: 15px 6px;
+}
+
+.ln[type=text]{
+    width: 40%;
+    display: flex;
+    float: right;
+    margin: 15px 6px;
+
+}
+
+.check{
+    display: flex;
+    margin-left:5px;
+    width: 100%;
+
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+input[type="password"] {
+    width: 95%;
+    border: 1px solid #767676;
+    border-radius: 2px;
+    font-size: 15px;
+    height: 50px;
+}
+
+::placeholder {
+    font-size: 18px; 
+    position: absolute;
+    top: 30%;
+    transition: all .4s;
+}
+
+input[type="password"]:focus::placeholder {
+    color: rgb(27, 66, 126);
+    font-size: 13px;
+    top: 1%;
+    transition: all .4s;
+}
+
+input[type="password"]:focus {
+    outline: none;
+    border-color: rgb(27, 66, 126);
+}
+

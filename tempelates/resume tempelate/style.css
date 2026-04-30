@@ -1,0 +1,238 @@
+*{
+    font-family: -apple-system,system-ui,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+
+}
+.main{
+    width:60%;
+    margin: auto;
+    display: flex;
+}
+.panelmain{
+    height: 140vh;
+    background-color: white;
+    width: 70%;
+    margin:50px auto;
+    color: black; 
+    box-shadow:80px 60px 100px 30px grey;
+
+}
+
+.sidemain{
+    height:140vh;
+    width:30%;
+    background-color: rgb(223, 202, 164);
+    margin: 50px auto;
+    box-shadow: 90px 60px 100px 0px grey;
+
+}
+.profilepic{
+    margin-left: -20px;
+    width: 255px;
+    height:400px;
+    margin-top: -330px;
+}
+
+.panel{
+    padding: 30px 30px;
+}
+
+.side{
+    padding:0px 20px;
+    margin-top: 330px;
+}
+
+.name{
+    color:rgb(132, 109, 109);
+    
+}
+.first{
+    font-size:40px;
+    margin-bottom: 0px;
+    text-transform: capitalize;
+}
+
+.title{
+    margin-top: 0px;
+    margin-bottom: 30px;
+}
+.month{
+    color: rgb(145, 144, 144);
+    font-weight: 700;
+}
+.workexp{
+    margin-top: 25px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+.paraheading{
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.company{
+    margin-bottom:5px ;
+}
+ul{
+    margin: 5px 0px;
+}
+
+.sksof{
+    display: flex;
+
+}
+.item{
+    padding-right: 20px;
+    width: 100%;
+    text-transform: uppercase;
+}
+
+.container{
+    border: solid 0px;
+    display: flex;
+    float: right;
+    width: 100px;
+    height: 9px;
+    background-color: rgb(204, 202, 202);
+    margin-top: 10px;
+}
+
+.progress{
+   
+    width:80%;
+    background-color: rgb(132, 109, 109);
+}
+
+.contact{
+    border-left:solid 1px;
+    padding-left: 15px;
+    line-height: 35px;
+    margin-left: 20px;
+}
+img{
+    width:20px;
+    height:20px;
+}
+.iconcontainer{
+    display: flex;
+}
+.icons{
+    width: 20px;
+    line-height: 35px;
+    
+}
+.nameofschool{
+    margin-bottom:-10px;
+}
+
+.hoimg{
+    width:50px;
+    height: 50px;
+    align-self: center;
+}
+
+.hobbies{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+
+}
+.hobb{
+    padding:0px 20px ;
+    text-transform: capitalize;
+}
+.one{
+    order: 1;
+    width: 62.6px;
+}
+.two{
+    order: 2;
+    width: 62.6px;
+}
+.three{
+    margin:0px 60px;
+    order: 3;
+    padding-top: 5px ;
+    padding-left: 25px ;
+
+}
+.four{
+    order: 4;
+    width: 62.6px;
+
+}
+.five{
+    order: 5;
+    width: 62.6px;
+}
+.language{
+    text-transform: capitalize;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+.circle{
+    margin-top: 10px;
+    border-radius: 50%;
+    height: 60px;
+    width: 60px;
+    background:conic-gradient(rgb(132, 109, 109) 340deg, rgb(204, 202, 202) 0deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.circle::before{
+    content:"";
+    position: absolute;
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    background-color: rgb(223, 202, 164);
+}
+
+.cirprogress{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.value{
+    position: relative;
+    font-size: 12px;
+}
+.usethis{
+    margin: 100px auto;
+    background-color: rgb(14, 14, 194); 
+    color: white;
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    width: 100px;
+    align-items: center;
+    padding: 10px 20px;
+    font-weight: 600;
+    font-size: 20px;
+    
+}
+@media print{
+    body{margin: 0px;}
+ 
+    .main{
+        width: 100%;
+        position: absolute;
+        top: -50px;
+    }
+    .sidemain{
+        height: 100vh;
+        box-shadow: none;
+    }
+    .panelmain{
+        height: 100vh;
+        box-shadow: none;
+    }
+    .profilepic {
+      position: relative;
+      left: 5px;  
+    }
+}

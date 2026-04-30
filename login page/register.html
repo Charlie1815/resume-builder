@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="register.css">
+    <title>Create Account</title>
+</head>
+
+<body>
+
+    <div class="main">
+
+        <h1>Create account</h1>
+        <form method="post" action="reg.php" onsubmit="return validateForm()">
+            <p>
+                <input type="text" required class="fn" placeholder="First Name" name="fn">
+            </p>
+            <p>
+                <input type="text" required class="ln" placeholder="Last Name" name="ln">
+            </p>
+            <p>
+                <input type="text" required placeholder="Email Address" name="email" class="email">
+            </p>
+            <span id="email_error" style="color: red;"></span>
+            <p>
+                <input type="password" required placeholder="Create Password" name="pass1" id="password">
+            </p>
+            <p>
+                <input type="password" required placeholder="Confirm Password" name="pass2" id="confirm_password">
+            </p>
+            <span id="error" style="color: red;"></span>
+            <div class="check">
+                <p>
+                    <label for="check">
+                        <input type="checkbox" id="check" required> I accept all terms & condition
+                    </label>
+                </p>
+            </div>
+            <p>
+                <button type="submit" name="reg" class="bluebutton">Sign Up</button>
+            </p>
+        </form>
+        <hr class="firsthr"><span class="textor">or</span>
+        <hr class="secondhr">
+
+        <p class="border">
+            <img src="img/instagram.png">Continue with Instagram
+        </p>
+        <p class="border">
+            <img src="img/facebook.png">Continue with Facebook
+        </p>
+        <p class="border">
+            <img src="img/google.png">Continue with Google
+        </p>
+        <p class="border">
+            <img src="img/twitter.png">Continue with Twitter
+        </p>
+        <p>Already have an account? <a href="loginpage.php"><u>Login now</u></a></p>
+
+    </div>
+
+    <script>
+        function validateForm() {
+            var password = document.getElementById("password").value;
+            var confirmPassword = document.getElementById("confirm_password").value;
+            var email = document.querySelector("input[name='email']").value;
+            var emailRegex = /^[a-zA-Z0-9._-]+@gmail.com$/;
+            var error = document.getElementById("error");
+            var emailError = document.getElementById("email_error");
+
+            // Check if passwords match
+            if (password !== confirmPassword) {
+                error.innerHTML = "Error: Passwords do not match";
+                document.getElementById("password").style.borderColor = "red";
+                document.getElementById("confirm_password").style.borderColor = "red";
+                return false;
+            } else {
+                error.innerHTML = "";
+                document.getElementById("password").style.borderColor = "green";
+                document.getElementById("confirm_password").style.borderColor = "green";
+            }
+
+            // Check if email is a valid gmail address
+            if (!emailRegex.test(email)) {
+                emailError.innerHTML = "Error: Please enter a valid gmail address.";
+                return false;
+            } else {
+                emailError.innerHTML = "";
+            }
+
+            // If all form fields are valid, return true
+            return true;
+        }
+    </script>
+</body>
+
+</html>
